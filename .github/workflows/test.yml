@@ -41,8 +41,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install
 
-      - name: Generate holiday data
-        run: pnpm build:data
+      - name: Build (generate holiday data + tsc)
+        run: pnpm build
 
       - run: pnpm run test --run
 
