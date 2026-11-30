@@ -1,6 +1,6 @@
 {
   "name": "@kang8/chinese-holidays",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "A lightweight library to determine Chinese public holidays and workdays",
   "type": "commonjs",
   "main": "dist/index.js",
