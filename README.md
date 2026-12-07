@@ -12,6 +12,8 @@
 
 </div>
 
+> 📅 **Latest data: 2027.** Holiday data covers 2007–2027, available since v1.1.0.
+
 ---
 
 ## ✨ Features
